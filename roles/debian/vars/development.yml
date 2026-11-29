@@ -70,6 +70,15 @@ debian_rust_targets:
   arm64: aarch64-unknown-linux-gnu
 
 debian_development_releases:
+  - name: ctop
+    version: 0.7.7
+    repo: bcicen/ctop
+    asset:
+      amd64: ctop-0.7.7-linux-amd64
+      arm64: ctop-0.7.7-linux-arm64
+    sha256:
+      amd64: b78374734ebe3d14b6edee3d5512c911c250d7fa7f3f964cb00acd3bc5a02a09
+      arm64: d8d91e0fea53a8c78fa81192f078272e5a92f0ea6c4f0e38ec7c944d76e6f02f
   - name: gitleaks
     version: 8.30.1
     repo: gitleaks/gitleaks

@@ -46,6 +46,7 @@
     name:
       - go
       - gitleaks
+      - ctop
       - lua
       - lua54
       - luarocks
